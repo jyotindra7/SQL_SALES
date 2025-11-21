@@ -1,3 +1,5 @@
+/*Identify which region has the highest average order profit, 
+and determine the single most profitable category within that best-performing region*/
 WITH TopRegion AS (
     
     SELECT
